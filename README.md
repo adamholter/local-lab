@@ -1,0 +1,23 @@
+# Local lab
+
+A local lab is your app running on your own machine with a few versions of one part of it, so you can click between them and use each one before you pick. Everything outside the part being changed stays the way it is in the product.
+
+I like these better than mockups because you find out fast which idea you'd keep using.
+
+`example/` is a small packing list app with a lab for adding items. To try it:
+
+    sh example/lab/start.sh
+
+Then open http://localhost:4000.
+
+## Format
+
+The lab lives in a `lab` folder in the project.
+
+- `ideas.json` is the area being worked on and the ideas, in order. Each has a title and a short pitch.
+- `start.sh` starts the app with the lab in it, on `PORT` if that's set.
+- `demo.mp4` shows before and after.
+
+`?v=0` is the app as it is today, `?v=1` is the first idea, and so on. The version you're on sticks while you click around.
+
+`lab-bar.js` is the strip along the top for switching. Copy it or write one that fits your stack. `?bar=0` hides it, for recording or for putting the lab inside another page.

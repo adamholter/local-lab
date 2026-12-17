@@ -1,0 +1,8 @@
+{
+  "area": "Adding items",
+  "ideas": [
+    { "title": "Paste a list", "pitch": "Type or paste everything at once. Commas and new lines become separate items, so a list from your notes goes in with one paste." },
+    { "title": "Last trip", "pitch": "What you packed last time sits under the box. Tap the things you need again instead of typing them." },
+    { "title": "How many nights", "pitch": "Say how long you're away and the clothes fill in with the right counts. Change the nights and the counts follow." }
+  ]
+}
