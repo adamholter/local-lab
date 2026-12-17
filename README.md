@@ -1,6 +1,6 @@
 # Local lab
 
-A local lab is your app running on your own machine with a few versions of one part of it, so you can click between them and use each one before you pick. Everything outside the part being changed stays the way it is in the product.
+A local lab is your app running on your own machine with a few versions of one part of it, so you can click between them and use each one before you pick. The ideas are built into the app's real code, so everything outside the part being changed still works.
 
 I like these better than mockups because you find out fast which idea you'd keep using.
 
@@ -18,6 +18,6 @@ The lab lives in a `lab` folder in the project.
 - `start.sh` starts the app with the lab in it, on `PORT` if that's set.
 - `demo.mp4` shows before and after.
 
-`?v=0` is the app as it is today, `?v=1` is the first idea, and so on. The version you're on sticks while you click around.
+`?v=0` is the app as it is today, running its own code and not a copy made for the lab. `?v=1` is the first idea, and so on. The version you're on sticks while you click around. If the app looks empty without data, add sample data the way the app normally stores it.
 
 `lab-bar.js` is the strip along the top for switching. Copy it or write one that fits your stack. `?bar=0` hides it, for recording or for putting the lab inside another page.
