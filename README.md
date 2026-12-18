@@ -20,4 +20,4 @@ The lab lives in a `lab` folder in the project.
 
 `?v=0` is the app as it is today, running its own code and not a copy made for the lab. `?v=1` is the first idea, and so on. The version you're on sticks while you click around. If the app looks empty without data, add sample data the way the app normally stores it.
 
-`lab-bar.js` is the strip along the top for switching. Copy it or write one that fits your stack. `?bar=0` hides it, for recording or for putting the lab inside another page.
+`lab-bar.js` is the strip along the top for switching. Copy it or write one that fits your stack. `?bar=0` hides it, for recording or for putting the lab inside another page, and it stays hidden while you click around.
